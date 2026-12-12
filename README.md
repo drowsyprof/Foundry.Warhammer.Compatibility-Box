@@ -32,7 +32,7 @@ https://github.com/jeremyglebe/wfrp4e-compatibility-box/releases/latest/download
 ## Compatibility
 
 - Package ID: `wfrp4e-compatibility-box`
-- Package version: `1.8.0`
+- Package version: `1.8.1`
 - Foundry VTT: minimum 14, verified 14
 - Required system: wfrp4e 9.6.1
 
