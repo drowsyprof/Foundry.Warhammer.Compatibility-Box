@@ -81,7 +81,8 @@
         "Prayers": "Prayers",
         "Traits": "Traits",
         "Skills": "Skills",
-        "Items": "Items"
+        "Items": "Items",
+        "Unit": "Unit"
       },
       "Drawer": {
         "Title": "Tests",
@@ -126,6 +127,21 @@
         "Duration": "Duration",
         "CastingNumber": "Casting Number",
         "Total": "Total"
+      },
+      "Unit": {
+        "Action": {
+          "AttackPool": "Attack Pool",
+          "BreakTest": "Break Test",
+          "PlayMusic": "Play Music",
+          "PassMusicAdvantage": "Pass Music Advantage"
+        },
+        "Tooltip": {
+          "AttackPool": "Rolls every attack the Unit makes against the one targeted token, as Manage Unit configures them.",
+          "Individuals": "Individuals",
+          "Ranks": "Ranks",
+          "Attacks": "Attacks",
+          "RankBonus": "Rank Bonus"
+        }
       }
     },
     "PaperDollArgon": {
