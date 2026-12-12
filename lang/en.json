@@ -99,7 +99,7 @@
       "Movement": {
         "Run": "Run",
         "Sprint": "Sprint",
-        "Hint": "Move {move}: each bubble is {distance} {units}."
+        "Hint": "Move {move}: each bubble is {distance}."
       },
       "PortraitConfig": {
         "Spells": {

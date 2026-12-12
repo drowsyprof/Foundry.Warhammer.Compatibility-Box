@@ -26,13 +26,13 @@ companions you want; integrations stay inactive when their required modules are 
 3. Launch a WFRP4e world. Enable the module in **Manage Modules** and save.
 
 ```text
-https://github.com/jeremyglebe/Foundry.Warhammer.Compatibility-Box/releases/latest/download/module.json
+https://github.com/jeremyglebe/wfrp4e-compatibility-box/releases/latest/download/module.json
 ```
 
 ## Compatibility
 
 - Package ID: `wfrp4e-compatibility-box`
-- Package version: `1.6.0`
+- Package version: `1.7.0`
 - Foundry VTT: minimum 14, verified 14
 - Required system: wfrp4e 9.6.1
 
@@ -69,9 +69,9 @@ scope when a current preference is missing.
 
 ## Releases and support
 
-- [Latest release](https://github.com/jeremyglebe/Foundry.Warhammer.Compatibility-Box/releases/latest)
-- [All releases](https://github.com/jeremyglebe/Foundry.Warhammer.Compatibility-Box/releases)
-- [Report a problem](https://github.com/jeremyglebe/Foundry.Warhammer.Compatibility-Box/issues)
+- [Latest release](https://github.com/jeremyglebe/wfrp4e-compatibility-box/releases/latest)
+- [All releases](https://github.com/jeremyglebe/wfrp4e-compatibility-box/releases)
+- [Report a problem](https://github.com/jeremyglebe/wfrp4e-compatibility-box/issues)
 
 For a useful bug report, include your Foundry, WFRP4e, and module versions, relevant companion
 versions, reproduction steps, and any console error. Avoid including private campaign data.
